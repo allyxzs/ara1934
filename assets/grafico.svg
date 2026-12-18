@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" font-family="sans-serif">
+<rect width="760" height="252" fill="#0b1220"/>
+<text x="32" y="44" fill="#eef4fb" font-size="24" font-weight="bold">ARA 1934 · grams fresh, dried, water</text>
+<text x="32" y="92" fill="#c8d6e4" font-size="16">fresh</text>
+<rect x="300" y="72" width="380.0" height="26" rx="13" fill="#a78bfa"/>
+<text x="692.0" y="92" fill="#eef4fb" font-size="16" font-weight="bold">1000 g</text>
+<text x="32" y="146" fill="#c8d6e4" font-size="16">dried</text>
+<rect x="300" y="126" width="78.7" height="26" rx="13" fill="#38bdf8"/>
+<text x="390.7" y="146" fill="#eef4fb" font-size="16" font-weight="bold">207 g</text>
+<text x="32" y="200" fill="#c8d6e4" font-size="16">water removed</text>
+<rect x="300" y="180" width="301.3" height="26" rx="13" fill="#4ade80"/>
+<text x="613.3" y="200" fill="#eef4fb" font-size="16" font-weight="bold">793 g</text>
+</svg>
